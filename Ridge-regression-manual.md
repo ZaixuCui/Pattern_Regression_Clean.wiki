@@ -9,15 +9,15 @@ Also, see the help within the function for the introduction of each variable.
 ### Doing K-fold cross-valition (split into K subsets by rank of subjects' scores)
 First, Run function ```Ridge_KFold_Sort```, set Permutation_Flag as 0. Prediction accuracy will be created with Pearson correlation and mean absolute error between actual and predicted scores.
 
-Second, Run function 'Ridge_KFold_Sort_Permutation' to create the random distribution of prediction accuracy. Based on this permutation results, we can determine whether our prediction accuracy acquired above is significant. 
+Second, Run function ```Ridge_KFold_Sort_Permutation``` to create the random distribution of prediction accuracy. Based on this permutation results, we can determine whether our prediction accuracy acquired above is significant. 
 
-Third, Run function 'Ridge_Weight' to create the contribution of all features. Here we used all subjects to calculate the contribution weight ```(Cui et al., 2018, Cerebral Cortex; Cui and Gong, 2018, NeuroImage)```. 
+Third, Run function ```Ridge_Weight``` to create the contribution of all features. Here we used all subjects to calculate the contribution weight ```(Cui et al., 2018, Cerebral Cortex; Cui and Gong, 2018, NeuroImage)```. 
 ### Using one group to predict another group
-First, Run function 'Ridge_APredictB', set Permutation_Flag as 0. Prediction accuracy will be created.
+First, Run function ```Ridge_APredictB```, set Permutation_Flag as 0. Prediction accuracy will be created.
 
-Second, Run function 'Ridge_APredictB_Permutation' to create the random distribution of prediction accuracy for permutation testing.
+Second, Run function ```Ridge_APredictB_Permutation``` to create the random distribution of prediction accuracy for permutation testing.
 
-Third, Run function 'Ridge_Weight' to create the contribution of all features. Here we used all subjects to calculate the contribution weight ```(Cui et al., 2018, Cerebral Cortex; Cui and Gong, 2018, NeuroImage)```. 
+Third, Run function ```Ridge_Weight``` to create the contribution of all features. Here we used all subjects to calculate the contribution weight ```(Cui et al., 2018, Cerebral Cortex; Cui and Gong, 2018, NeuroImage)```. 
 ## Ridge_CZ_RandomCV.py
-Run function 'Ridge_KFold_Random_MultiTimes' to create prediction accuracy of repeated random K-fold cross-validation. 
+Run function ```Ridge_KFold_Random_MultiTimes``` to create prediction accuracy of repeated random K-fold cross-validation. 
 ## Ridge_CZ_LOOCV.py
