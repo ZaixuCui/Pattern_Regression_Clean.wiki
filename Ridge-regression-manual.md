@@ -19,5 +19,7 @@ Second, Run function ```Ridge_APredictB_Permutation``` to create the random dist
 
 Third, Run function ```Ridge_Weight``` to create the contribution of all features. Here we used all subjects to calculate the contribution weight ```(Cui et al., 2018, Cerebral Cortex; Cui and Gong, 2018, NeuroImage)```. 
 ## Ridge_CZ_RandomCV.py
-Run function ```Ridge_KFold_Random_MultiTimes``` to create prediction accuracy of repeated random K-fold cross-validation. 
+Run function ```Ridge_KFold_Random_MultiTimes``` to create prediction accuracy of repeated random K-fold cross-validation. This function repeated function ```Ridge_KFold_RandomCV``` several times. 
+
+As we generally use repeated random K-fold cross-validation as a validation to show its prediction accuracy is similar to ```Ridge_CZ_Sort.py``` function. Therefore, here, we did not include the permutation test for repeated random K-fold cross-validation.
 ## Ridge_CZ_LOOCV.py
