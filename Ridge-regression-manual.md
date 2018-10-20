@@ -23,3 +23,11 @@ Run function ```Ridge_KFold_Random_MultiTimes``` to create prediction accuracy o
 
 As we generally use repeated random K-fold cross-validation as a validation to show its prediction accuracy is similar to ```Ridge_CZ_Sort.py``` function. Therefore, here, we did not include the permutation test for repeated random K-fold cross-validation.
 ## Ridge_CZ_LOOCV.py
+LOOCV is not recommended. But if you have pretty small sample size, you may have to use this.
+
+First, run function ```Ridge_LOOCV```, set Permutation_Flag as 0. Prediction accuracy will be created. 
+
+Second, run function ```Ridge_LOOCV_Permutation``` to create the random distribution of prediction accuracy for permutation testing.
+
+Third, run function ```Ridge_Weight``` to create the contribution of all features.
+
