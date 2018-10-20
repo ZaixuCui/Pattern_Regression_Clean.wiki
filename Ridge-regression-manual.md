@@ -4,7 +4,7 @@ Here, we provide three choices, i.e., ```Ridge_CZ_Sort.py```, ```Ridge_CZ_Random
 
 About usage for the function, see https://github.com/ZaixuCui/Pattern_Regression_Clean/blob/master/Example.py for the examples.
 ## Ridge_CZ_Sort.py
-First, Run function 'Ridge_KFold_Sort' function, see the help within the function for each variable introduction
+First, Run function 'Ridge_KFold_Sort' function, see the help within the function for each variable introduction.
 
 Ridge_KFold_Sort(Subjects_Data, Subjects_Score, Fold_Quantity, Alpha_Range, ResultantFolder, Parallel_Quantity, Permutation_Flag)
 
