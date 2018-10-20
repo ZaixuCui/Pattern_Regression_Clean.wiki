@@ -7,7 +7,7 @@ About usage for the function, see https://github.com/ZaixuCui/Pattern_Regression
 Also, see the help within the function for the introduction of each variable.
 ## Ridge_CZ_Sort.py
 ### Doing K-fold cross-valition (split into K subsets by rank of subjects' scores)
-First, Run function 'Ridge_KFold_Sort', set Permutation_Flag as 0. Prediction accuracy will be created with Pearson correlation and mean absolute error between actual and predicted scores.
+First, Run function ```Ridge_KFold_Sort```, set Permutation_Flag as 0. Prediction accuracy will be created with Pearson correlation and mean absolute error between actual and predicted scores.
 
 Second, Run function 'Ridge_KFold_Sort_Permutation' to create the random distribution of prediction accuracy. Based on this permutation results, we can determine whether our prediction accuracy acquired above is significant. 
 
