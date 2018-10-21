@@ -21,5 +21,7 @@ Codes for the repeated random N-fold cross validation. Each time, all subjects a
 ## RVR_LOOCV
 Codes for leave-one-out cross validation. Unless the sample size is pretty small, I will not use LOOCV, as it may lead to biased and unstable results ```(Varoquaux, et al., 2017, NeuroImage)```. 
 
+We 
+
 ## RVR_APredictB
 
