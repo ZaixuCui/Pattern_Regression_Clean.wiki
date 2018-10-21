@@ -16,12 +16,11 @@ If ```Weight_Flag``` was set to 1, the function also generates the contribution 
 Then, run function ```RVR_NFolds_Sort_Permutation.m``` to generate the random distribution of prediction accuracy to determine whether the acquired accuracies above are significantly higher than by chance. 
 
 ## RVR_NFolds_RandomCV
-Codes for the repeated random N-fold cross validation. Each time, all subjects are randomly divided into N subsets. ```CVRepeatTimes``` variable defines the repetition time for the N-fold cross validation. I generally use this as a validation of the results of ```RVR_NFolds_Sort```
+Codes for the repeated random N-fold cross validation. Each time, all subjects are randomly divided into N subsets. ```CVRepeatTimes``` variable defines the repetition time for the N-fold cross validation. I generally use this as a validation of the results of ```RVR_NFolds_Sort```.
   
 ## RVR_LOOCV
-Codes for leave-one-out cross validation. Unless the sample size is pretty small, I will not use LOOCV, as it may lead to biased and unstable results ```(Varoquaux, et al., 2017, NeuroImage)```. 
+Codes for leave-one-out cross validation. Unless the sample size is pretty small, I will not use LOOCV, as it may lead to biased and unstable results ```(Varoquaux, et al., 2017, NeuroImage)```. The function reported the prediction accuracy (i.e., correlation and mean absolute error) and features contribution.
 
-We 
-
+Users need to write functions to do permutation test to determine if the acquired accuracy is significantly higher than by chance. Just run ```RVR_LOOCV``` 1000 times, each time with Permutation_Flag = 1. 
 ## RVR_APredictB
 
