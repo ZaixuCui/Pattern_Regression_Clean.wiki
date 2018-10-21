@@ -24,4 +24,9 @@ Codes for leave-one-out cross validation. Unless the sample size is pretty small
 Users need to write functions to do permutation test to determine if the acquired accuracy is significantly higher than by chance. Just run ```RVR_LOOCV``` 1000 times, each time with input variable ```Permutation_Flag = 1```. 
 
 ## RVR_APredictB.m
+Codes for one group predict another group. The function reported the prediction accuracy (i.e., correlation and mean absolute error).
+
+Users need to write functions to do permutation test to determine if the acquired accuracy is significantly higher than by chance. Just run ```RVR_APredictB``` 1000 times, each time with input variable ```Permutation_Flag = 1```. 
+
+## CorrFilter_RVR_LOOCV.m
 
