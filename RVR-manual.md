@@ -8,19 +8,20 @@ If you want to use feature selection method, we provide ```CorrFilter_RVR_LOOCV.
  
 #### About usage for the function, see the help within the function for the introduction of each variable. 
 
-## RVR_NFolds_Sort
+## RVR_NFolds_Sort.m
 Codes for N-fold cross validation. We sorted all subjects according to the scores and then split all subjects into N subsets according to the rank (Cui and Gong, 2018, NeuroImage; Cui et al., 2018, Cerebral Cortex). The prediction accuracy is calculated (i.e., Pearson correlation and mean absolute error). 
 
 If ```Weight_Flag``` was set to 1, the function also generates the contribution weight of each feature. All subjects are used to construct a new model, and the absolute values of coefficients of the model are used to quantify the contribution of the features. 
 
 Then, run function ```RVR_NFolds_Sort_Permutation.m``` to generate the random distribution of prediction accuracy to determine whether the acquired accuracies above are significantly higher than by chance. 
 
-## RVR_NFolds_RandomCV
+## RVR_NFolds_RandomCV.m
 Codes for the repeated random N-fold cross validation. Each time, all subjects are randomly divided into N subsets. ```CVRepeatTimes``` variable defines the repetition time for the N-fold cross validation. I generally use this as a validation of the results of ```RVR_NFolds_Sort```.
   
-## RVR_LOOCV
+## RVR_LOOCV.m
 Codes for leave-one-out cross validation. Unless the sample size is pretty small, I will not use LOOCV, as it may lead to biased and unstable results ```(Varoquaux, et al., 2017, NeuroImage)```. The function reported the prediction accuracy (i.e., correlation and mean absolute error) and features contribution.
 
 Users need to write functions to do permutation test to determine if the acquired accuracy is significantly higher than by chance. Just run ```RVR_LOOCV``` 1000 times, each time with input variable Permutation_Flag = 1. 
-## RVR_APredictB
+
+## RVR_APredictB.m
 
