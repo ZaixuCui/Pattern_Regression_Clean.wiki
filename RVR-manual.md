@@ -21,6 +21,6 @@ Codes for the repeated random N-fold cross validation. Each time, all subjects a
 ## RVR_LOOCV
 Codes for leave-one-out cross validation. Unless the sample size is pretty small, I will not use LOOCV, as it may lead to biased and unstable results ```(Varoquaux, et al., 2017, NeuroImage)```. The function reported the prediction accuracy (i.e., correlation and mean absolute error) and features contribution.
 
-Users need to write functions to do permutation test to determine if the acquired accuracy is significantly higher than by chance. Just run ```RVR_LOOCV``` 1000 times, each time with Permutation_Flag = 1. 
+Users need to write functions to do permutation test to determine if the acquired accuracy is significantly higher than by chance. Just run ```RVR_LOOCV``` 1000 times, each time with input variable Permutation_Flag = 1. 
 ## RVR_APredictB
 
