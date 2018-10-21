@@ -11,7 +11,7 @@ If ```Weight_Flag``` was set to 1, the function also generates the contribution 
 Then, run function ```RVR_NFolds_Sort_Permutation.m``` to generate the random distribution of prediction accuracy to determine whether the acquired accuracies above are significantly higher than by chance. 
 
 ## RVR_NFolds_RandomCV
-Codes for repeated random N-fold cross validation. Each time, all subjects are randomly divided into N subsets. ```CVRepeatTimes``` variable defines the repetition time for the N-fold cross validation. I generally use this as a validation of the results of ```RVR_NFolds_Sort```
+Codes for the repeated random N-fold cross validation. Each time, all subjects are randomly divided into N subsets. ```CVRepeatTimes``` variable defines the repetition time for the N-fold cross validation. I generally use this as a validation of the results of ```RVR_NFolds_Sort```
   
 ## RVR_LOOCV
 
