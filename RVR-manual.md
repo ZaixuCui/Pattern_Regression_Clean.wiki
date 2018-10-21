@@ -3,7 +3,7 @@ Relevance vector regression (RVR) is a Bayesian extension of support vector regr
 Here we provide functions ```RVR_NFolds_Sort.m```, ```RVR_NFolds_RandomCV.m```, ```RVR_LOOCV.m```, ```RVR_APredictB.m```, and .
 
 ## RVR_NFolds_Sort
-N-fold cross validation was used here. We sorted all subjects according to the scores and then split all subjects into n subsets according to the rank (Cui and Gong, 2018, NeuroImage; Cui et al., 2018, Cerebral Cortex). The prediction accuracy will be calculated (i.e., Pearson correlation and mean absolute error). 
+Codes for N-fold cross validation. We sorted all subjects according to the scores and then split all subjects into n subsets according to the rank (Cui and Gong, 2018, NeuroImage; Cui et al., 2018, Cerebral Cortex). The prediction accuracy will be calculated (i.e., Pearson correlation and mean absolute error). 
 
 If ```Weight_Flag``` was set to 1, the function also generates the contribution weight of each feature. All subjects will be used to construct a new model, and the absolute values of coefficients of the model are used to quantify the contribution of the features. 
 
